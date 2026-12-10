@@ -1,0 +1,42 @@
+DivaExtendRecomp: Hatsune Miku -Project DIVA- extend, nativo para Windows
+=========================================================================
+(English: README.txt)
+
+Necesitas TU copia del juego: la ISO japonesa NPJH50465 v1.01 (versión de PSN).
+Este paquete no trae nada del juego: ni archivos, ni claves, ni código generado a partir de él.
+
+Cómo empezar
+------------
+1. Descomprime esta carpeta donde quieras (mejor en una ruta sin caracteres raros).
+2. Abre DivaExtendRecomp.exe.
+3. Pulsa «Elegir ISO» y elige tu ISO.
+4. Pulsa «Preparar juego». Tarda unos 5 minutos y se hace una sola vez:
+   - comprueba la ISO y la extrae en game\jp;
+   - descifra el ejecutable con pspdecrypt, que se descarga una vez de su página oficial
+     (github.com/John-K/pspdecrypt) y se comprueba con su huella SHA256;
+   - traduce el código del juego a C y lo compila con Zig, que también se descarga una vez
+     (ziglang.org, unos 100 MB) y se comprueba igual;
+   - arma las versiones en español de México y en inglés.
+5. Pulsa JUGAR.
+
+Requisitos: Windows 10 u 11 de 64 bits y una gráfica con OpenGL 3.3 (sin ella hay un modo por
+software, más lento). Internet solo la primera vez que preparas el juego.
+
+Teclado: flechas = cruceta · Z = × · X = ○ · A = □ · S = △ · Q / W = L / R ·
+Enter = START · Retroceso = SELECT. Los mandos de Xbox y compatibles funcionan solos.
+Mantén Tab para acelerar logos y cargas. F11 o Alt+Enter: pantalla completa.
+
+Opciones del launcher
+---------------------
+- Idioma: Español (México), English o el japonés original. La primera vez se elige el de
+  Windows. Los títulos y letras de las canciones se quedan en japonés, y EASY, COOL, PERFECT…
+  en inglés, como en el juego original. También puedes instalar una traducción de terceros:
+  arrastra su parche .xdelta o su ISO traducida a la ventana.
+- DLC: añade paquetes .EDAT (carpetas o .zip). Después impórtalos en el juego:
+  Opciones → Importar cont. adic. (en japonés, 追加データインポート).
+- 60 FPS (experimental), VSync, resolución 1x–8x, pantalla completa, volumen.
+
+Tus partidas están en game\data\ms\PSP\SAVEDATA (botón «Partidas»).
+
+Más información y código: https://github.com/abdiCobos/DivaExtendRecomp
+Este proyecto no está afiliado a SEGA ni a Crypton Future Media.

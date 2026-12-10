@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./DivaExtend.sh</path>
+    <name>Hatsune Miku: Project DIVA extend</name>
+    <desc>Static recompilation of the PSP rhythm game Hatsune Miku: Project DIVA extend, playing from your own ISO-derived data.</desc>
+    <releasedate>20110623T000000</releasedate>
+    <developer>Sega</developer>
+    <publisher>Sega</publisher>
+    <genre>Rhythm</genre>
+    <image>./divaextend/screenshot.png</image>
+  </game>
+</gameList>

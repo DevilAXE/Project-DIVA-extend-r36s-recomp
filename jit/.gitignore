@@ -1,0 +1,9 @@
+test
+bench
+test-a64
+test-glue
+test-hle-a64
+test-fallback-a64
+test-fpu-a64
+test-int-a64
+*.core

@@ -1,0 +1,35 @@
+# Game data and anything derived from the ISO: never committed.
+*.iso
+*.cso
+*.zip
+*.cpk
+*.pmf
+*.BIN
+*.bin
+*.elf
+/game/
+/keys/
+/dlc/
+*.EDAT
+*.edat
+
+# Generated game code and build outputs.
+/build/
+/build-*/
+/toolchain/
+/tmpbuild/
+*.o
+*.a
+*.so
+
+# English/translation packs and patches that contain game data.
+/parche*/
+*.xdelta
+*.ppf
+
+# Local settings, logs and captures.
+/data/
+/log.txt
+/ge_time.txt
+/frame_*.ppm
+__pycache__/

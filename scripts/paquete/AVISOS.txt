@@ -1,0 +1,24 @@
+Componentes de terceros
+=======================
+
+Incluidos en este paquete
+-------------------------
+- psprecomp (runtime y allegrexrecomp), fork «diva-recomp» de Rhalekey, con los cambios de
+  DivaExtendRecomp (patches/ en el repositorio). Licencia MIT: licencias/psprecomp-LICENSE.txt.
+  https://github.com/sp00nznet/psprecomp · https://github.com/Rhalekey/psprecomp
+- xdelta3 3.2.2 (bin/xdelta3.exe), de Joshua MacDonald. Licencia Apache 2.0:
+  licencias/xdelta3-LICENSE.txt. https://github.com/jmacd/xdelta
+- M PLUS Rounded 1c Bold (fonts/), de The Rounded M+ Project Authors, para las imágenes
+  traducidas. Licencia SIL Open Font License 1.1: fonts/OFL.txt.
+  https://github.com/google/fonts/tree/main/ofl/mplusrounded1c
+- DivaExtendRecomp (launcher, host y traducciones), licencia MIT: LICENSE.txt.
+
+Descargados al preparar el juego (no incluidos)
+-----------------------------------------------
+- pspdecrypt 1.0, de John-K y colaboradores (GPL-3.0), desde
+  https://github.com/John-K/pspdecrypt/releases (SHA256 B915E4CE…D045). Descifra el EBOOT de
+  tu copia del juego. Se guarda en tools\pspdecrypt.
+- Zig 0.17.1 (MIT), desde https://ziglang.org/download/ (SHA256 B03F477A…562E). Compila el C
+  generado a partir de tu EBOOT. Se guarda en tools\zig.
+
+Ni el paquete ni el repositorio incluyen archivos del juego, claves de PSP ni código generado.

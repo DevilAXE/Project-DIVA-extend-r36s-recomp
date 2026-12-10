@@ -1,0 +1,251 @@
+# Imágenes con texto, Español de México. Ver src/lang/image.h.
+# archivo | borrar x,y,ancho,alto | x,línea base | estilo | texto
+# Las líneas de un mismo archivo van juntas.
+
+# Cabeceras de pantalla: el texto japonés va de x=57 a ~200, de y=26 a 39; «POINT», de x=413 a 433, de y=7 a 11.
+menu_title_adhk.png | 54,24,400,20 | 57,39 | cabecera | Ad hoc
+menu_title_adhk.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_crsl.png | 54,24,400,20 | 57,39 | cabecera | Elegir personaje
+menu_title_crsl.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_edit.png | 54,24,400,20 | 57,39 | cabecera | Modo Edición
+menu_title_edit.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_home.png | 54,24,400,20 | 57,39 | cabecera | Inicio
+menu_title_home.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_modl.png | 54,24,400,20 | 57,39 | cabecera | Conversión de módulos
+menu_title_modl.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_msbx.png | 54,24,400,20 | 57,39 | cabecera | Caja de música
+menu_title_msbx.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_optn.png | 54,24,400,20 | 57,39 | cabecera | Opciones
+menu_title_optn.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_plys.png | 54,24,400,20 | 57,39 | cabecera | Récords
+menu_title_plys.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_prvd.png | 54,24,400,20 | 57,39 | cabecera | Galería PV
+menu_title_prvd.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_room.png | 54,24,400,20 | 57,39 | cabecera | Cuarto DIVA
+menu_title_room.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_rtmg.png | 54,24,400,20 | 57,39 | cabecera | Juego rítmico
+menu_title_rtmg.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_shop.png | 54,24,400,20 | 57,39 | cabecera | Tienda
+menu_title_shop.png | 412,6,44,7 | 413,11 | mini | PTS
+menu_title_visl.png | 54,24,400,20 | 57,39 | cabecera | Biblioteca visual
+menu_title_visl.png | 412,6,44,7 | 413,11 | mini | PTS
+
+# Ayudas de botones (menu_base_01): aceptar, volver, sí, no y repetir, a la derecha del «:».
+menu_base_01.png | 214,0,42,14 | 216,12 | boton | Aceptar
+menu_base_01.png | 214,13,42,15 | 216,26 | boton | Volver
+menu_base_01.png | 214,27,42,15 | 216,39 | boton | Sí
+menu_base_01.png | 207,41,49,15 | 209,53 | boton | No
+menu_base_01.png | 207,55,49,15 | 209,67 | boton | Repetir
+
+# Pantalla de inicio (home_base_01): DEFAULT CHARACTER y SET (botón y su copia apagada).
+home_base_01.png | 210,4,96,5 | 211,8 | mini | PERSONAJE PREDET.
+home_base_01.png | 214,222,38,5 | 217,226 | mini_blanco | EQUIPAR
+home_base_01.png | 214,243,38,5 | 217,247 | mini_sombra | EQUIPAR
+
+# home_base_02: objetos 【HELP】/【CHALLENGE】 (texto tras el corchete), cambiar personaje, SET, ITEM, DEFAULT CHARACTER, NO IMAGE.
+home_base_02.png | 162,0,66,13 | 163,9 | ayuda | Asistencia
+home_base_02.png | 162,12,66,13 | 163,21 | ayuda | Escudo combo
+home_base_02.png | 162,24,66,13 | 163,33 | ayuda | Recuperar
+home_base_02.png | 160,140,75,12 | 162,149 | ayuda | Sobrevivir
+home_base_02.png | 108,115,62,12 | 110,124 | carta_oro | Cambiar personaje
+home_base_02.png | 176,115,52,12 | 178,124 | carta_plata | Cambiar personaje
+home_base_02.png | 225,85,40,10 | 226,92 | ayuda | EQUIPAR
+home_base_02.png | 280,88,40,5 | 281,92 | mini | OBJETO
+home_base_02.png | 362,11,110,5 | 363,15 | mini | PERSONAJE PREDET.
+home_base_02.png | 14,26,102,12 | 25,36 | noimg_g | SIN IMAGEN
+home_base_02.png | 33,91,62,9 | 34,98 | noimg | SIN IMAGEN
+
+# menu_base_02: ACHIEVEMENT.
+menu_base_02.png | 113,42,48,5 | 114,46 | mini_gris | LOGRO
+
+# NO IMAGE de las miniaturas (sobre el dibujo de círculos: se borra solo la franja del texto).
+menu_info_gallery.png | 85,29,48,8 | 86,35 | noimg_c | SIN IMAGEN
+plst_thmb_01.png | 257,161,61,9 | 258,168 | noimg | SIN IMAGEN
+shop_thum_03.png | 449,27,61,9 | 450,34 | noimg | SIN IMAGEN
+
+# Títulos de las pantallas de sistema (mtit_base_01..05): traspaso de datos, autoguardado, instalar datos, importar contenido adicional y configurar la instalación.
+mtit_base_01.png | 24,1,309,15 | 26,13 | titulo | Traspaso de datos
+mtit_base_02.png | 24,1,309,15 | 26,13 | titulo | Autoguardado
+mtit_base_03.png | 24,1,309,15 | 26,13 | titulo | Instalar datos del juego
+mtit_base_04.png | 24,1,309,15 | 26,13 | titulo | Importar contenido adicional
+mtit_base_05.png | 24,1,309,15 | 26,13 | titulo | Configurar instalación
+
+# Resultados (menu_result): la cabecera y las dos barras de botones (mover, captura de pantalla, elegir, volver).
+menu_result.png | 22,2,80,14 | 24,13 | titulo_res | Resultados
+menu_result.png | 256,34,30,11 | 257,42 | barra | Mover
+menu_result.png | 304,34,82,11 | 305,42 | barra | Captura de pantalla
+menu_result.png | 404,34,29,11 | 405,42 | barra | Elegir
+menu_result.png | 450,34,29,11 | 451,42 | barra | Volver
+menu_result.png | 357,340,29,11 | 358,348 | barra | Mover
+menu_result.png | 404,340,29,11 | 405,348 | barra | Elegir
+menu_result.png | 450,340,29,11 | 451,348 | barra | Volver
+
+# Perfil (plst_base_01): apodo, título, canción favorita, perfil de usuario / amigo y los nombres de personaje en kana.
+plst_base_01.png | 72,4,76,11 | 74,12 | etiqueta | Apodo
+plst_base_01.png | 72,38,76,11 | 74,46 | etiqueta | Título
+plst_base_01.png | 72,72,76,11 | 74,80 | etiqueta | Canción favorita
+plst_base_01.png | 80,121,121,13 | 90,131 | verde | Perfil de usuario
+plst_base_01.png | 80,137,121,13 | 121,147 | verde | Amigo
+plst_base_01.png | 382,2,78,16 | 386,14 | nombre | Hatsune Miku
+plst_base_01.png | 382,22,78,16 | 386,34 | nombre | Kagamine Rin
+plst_base_01.png | 382,42,78,16 | 386,54 | nombre | Kagamine Len
+plst_base_01.png | 382,62,110,16 | 386,74 | nombre | Megurine Luka
+plst_base_01.png | 382,82,110,16 | 386,94 | nombre | KAITO
+plst_base_01.png | 382,102,110,16 | 386,114 | nombre | MEIKO
+plst_base_01.png | 382,122,110,16 | 386,134 | nombre | Akita Neru
+plst_base_01.png | 382,142,110,16 | 386,154 | nombre | Yowane Haku
+plst_base_01.png | 382,162,110,16 | 386,174 | nombre | Sakine Meiko
+
+# Rango para superar (pv_rank_01), sobre fondo oscuro casi liso.
+pv_rank_01.png | 140,136,232,29 | 153,159 | grande | Rango para superar
+
+# Modo edición (edit_base_04): compás 1/600 e inicio, la lista ritmo…letra (alineada a la derecha en x=73), módulos A/B,
+# cambiar personaje, las pestañas ritmo/objetivo/personaje/escenario y los avisos de inicio/final en ajuste.
+edit_base_04.png | 9,81,38,9 | 10,88 | gris_tab | Compás 1
+edit_base_04.png | 319,81,47,9 | 320,88 | gris_tab | Compás 600
+edit_base_04.png | 1,95,48,9 | 10,102 | gris_tab | Inicio
+edit_base_04.png | 2,107,74,11 | 42,116 | lista | Ritmo
+edit_base_04.png | 2,121,74,11 | 27,130 | lista | Objetivo
+edit_base_04.png | 2,136,74,10 | 7,144 | lista | Chance Time
+edit_base_04.png | 2,150,74,10 | 35,158 | lista | Cámara
+edit_base_04.png | 2,163,74,11 | 42,172 | lista | Fondo
+edit_base_04.png | 2,178,74,10 | 37,186 | lista | Efecto
+edit_base_04.png | 2,192,74,10 | 44,200 | lista | Letra
+edit_base_04.png | 14,207,62,8 | 20,213 | modulo_oro | Módulo A
+edit_base_04.png | 14,220,62,9 | 20,227 | modulo_plata | Módulo B
+edit_base_04.png | 90,150,53,10 | 100,157 | carta_oro_c | Cambiar
+edit_base_04.png | 90,160,53,8 | 96,165 | carta_oro_c | personaje
+edit_base_04.png | 90,208,53,11 | 100,214 | carta_plata_c | Cambiar
+edit_base_04.png | 93,219,50,1 | 96,222 | carta_plata_c | personaje
+edit_base_04.png | 165,110,65,10 | 170,118 | pestana | Ritmo
+edit_base_04.png | 165,135,65,10 | 170,143 | pestana | Objetivo
+edit_base_04.png | 165,161,65,10 | 170,168 | pestana | Personaje
+edit_base_04.png | 165,185,65,10 | 170,193 | pestana | Escenario
+edit_base_04.png | 150,201,108,16 | 155,213 | aviso | Fijando inicio
+edit_base_04.png | 150,219,108,16 | 155,231 | aviso | Fijando final
+
+# Ayudas de controles (menu_help_01/02): el texto tras cada «icono:», hasta el siguiente icono. Generado con build/lang_src/img/t/help.py.
+menu_help_01.png | 16,0,77,10 | 17,8 | ayuda_menu | Elegir
+menu_help_01.png | 109,0,56,10 | 110,8 | ayuda_menu | Volver
+menu_help_01.png | 182,0,79,10 | 183,8 | ayuda_menu | Borrar
+menu_help_01.png | 278,0,67,10 | 279,8 | ayuda_menu | Voltear horiz.
+menu_help_01.png | 362,0,87,10 | 363,8 | ayuda_menu | Mover
+menu_help_01.png | 465,0,46,10 | 466,8 | ayuda_menu | Velocidad
+menu_help_01.png | 16,11,77,10 | 17,19 | ayuda_menu | Confirmar
+menu_help_01.png | 110,11,55,10 | 111,19 | ayuda_menu | Cerrar
+menu_help_01.png | 181,11,80,10 | 182,19 | ayuda_menu | Ritmo
+menu_help_01.png | 278,11,67,10 | 279,19 | ayuda_menu | Movimiento
+menu_help_01.png | 362,11,87,10 | 363,19 | ayuda_menu | Notas simultáneas
+menu_help_01.png | 461,11,50,10 | 462,19 | ayuda_menu | Mover opción
+menu_help_01.png | 15,22,64,10 | 16,30 | ayuda_menu | Cargar
+menu_help_01.png | 96,22,53,10 | 97,30 | ayuda_menu | Cancelar
+menu_help_01.png | 165,22,96,10 | 166,30 | ayuda_menu | Elegir personaje
+menu_help_01.png | 277,22,68,10 | 278,30 | ayuda_menu | Vista previa
+menu_help_01.png | 361,22,88,10 | 362,30 | ayuda_menu | Cambiar tiempo
+menu_help_01.png | 462,22,49,10 | 463,30 | ayuda_menu | Zoom
+menu_help_01.png | 16,33,77,10 | 17,41 | ayuda_menu | Guardar
+menu_help_01.png | 110,33,55,10 | 111,41 | ayuda_menu | Borrar datos
+menu_help_01.png | 181,33,80,10 | 182,41 | ayuda_menu | Editar
+menu_help_01.png | 278,33,67,10 | 279,41 | ayuda_menu | Escuchar
+menu_help_01.png | 362,33,87,10 | 363,41 | ayuda_menu | Cambiar
+menu_help_01.png | 461,33,50,10 | 462,41 | ayuda_menu | Vel. cámara
+menu_help_01.png | 15,44,78,10 | 16,52 | ayuda_menu | Siguiente
+menu_help_01.png | 109,44,56,10 | 110,52 | ayuda_menu | Metrónomo
+menu_help_01.png | 181,44,80,10 | 182,52 | ayuda_menu | Quitar
+menu_help_01.png | 278,44,67,10 | 279,52 | ayuda_menu | Cambiar diseño
+menu_help_01.png | 361,44,88,10 | 362,52 | ayuda_menu | Cambiar preajuste
+menu_help_01.png | 461,44,50,10 | 462,52 | ayuda_menu | Tiempo
+menu_help_01.png | 15,55,78,10 | 16,63 | ayuda_menu | Cambiar color
+menu_help_01.png | 110,55,55,10 | 111,63 | ayuda_menu | Ver info
+menu_help_01.png | 182,55,79,10 | 183,63 | ayuda_menu | Menú
+menu_help_01.png | 277,55,68,10 | 278,63 | ayuda_menu | Recomendado
+menu_help_01.png | 361,55,150,10 | 362,63 | ayuda_menu | Mover por pulsos
+menu_help_01.png | 15,66,78,10 | 16,74 | ayuda_menu | Pegar
+menu_help_01.png | 109,66,56,10 | 110,74 | ayuda_menu | Pegar
+menu_help_01.png | 182,66,79,10 | 183,74 | ayuda_menu | Información
+menu_help_01.png | 278,66,67,10 | 279,74 | ayuda_menu | Proteger
+menu_help_01.png | 361,66,150,10 | 362,74 | ayuda_menu | Cambiar velocidad
+menu_help_01.png | 15,77,78,10 | 16,85 | ayuda_menu | Perfil
+menu_help_01.png | 109,77,56,10 | 110,85 | ayuda_menu | Voltear vert.
+menu_help_01.png | 182,77,79,10 | 183,85 | ayuda_menu | Oír canción
+menu_help_01.png | 277,77,68,10 | 278,85 | ayuda_menu | Recolocar
+menu_help_01.png | 361,77,150,10 | 362,85 | ayuda_menu | Cambiar inicio de reproducción
+menu_help_01.png | 16,88,77,10 | 17,96 | ayuda_menu | Resumen
+menu_help_01.png | 110,88,55,10 | 111,96 | ayuda_menu | Cambiar BGM
+menu_help_01.png | 181,88,80,10 | 182,96 | ayuda_menu | Copiar
+menu_help_01.png | 277,88,68,10 | 278,96 | ayuda_menu | Ordenar
+menu_help_01.png | 361,88,150,10 | 362,96 | ayuda_menu | Posición de cámara
+menu_help_02.png | 31,0,60,10 | 32,8 | ayuda_menu | Aceptar
+menu_help_02.png | 107,0,110,10 | 108,8 | ayuda_menu | Mover cámara
+menu_help_02.png | 235,0,86,10 | 236,8 | ayuda_menu | Siguiente
+menu_help_02.png | 339,0,83,10 | 340,8 | ayuda_menu | Objeto de ayuda
+menu_help_02.png | 439,0,72,10 | 440,8 | ayuda_menu | Ver PV
+menu_help_02.png | 30,11,61,10 | 31,19 | ayuda_menu | Sistema
+menu_help_02.png | 124,11,93,10 | 125,19 | ayuda_menu | Mover
+menu_help_02.png | 235,11,86,10 | 236,19 | ayuda_menu | Cambiar modo
+menu_help_02.png | 337,11,67,10 | 338,19 | ayuda_menu | Por defecto
+menu_help_02.png | 422,11,89,10 | 423,19 | ayuda_menu | Elegir personaje
+menu_help_02.png | 30,22,61,10 | 31,30 | ayuda_menu | Al pulso
+menu_help_02.png | 127,22,90,10 | 128,30 | ayuda_menu | Mover
+menu_help_02.png | 236,22,85,10 | 237,30 | ayuda_menu | Registrar
+menu_help_02.png | 354,22,50,10 | 355,30 | ayuda_menu | Zoom
+menu_help_02.png | 436,22,75,10 | 437,30 | ayuda_menu | Por defecto
+menu_help_02.png | 31,33,60,10 | 32,41 | ayuda_menu | Personaje
+menu_help_02.png | 126,33,91,10 | 127,41 | ayuda_menu | Fijar dirección
+menu_help_02.png | 235,33,86,10 | 236,41 | ayuda_menu | Anterior
+menu_help_02.png | 338,33,66,10 | 339,41 | ayuda_menu | Girar
+menu_help_02.png | 435,33,76,10 | 436,41 | ayuda_menu | Elegir todo
+menu_help_02.png | 31,44,60,10 | 32,52 | ayuda_menu | Salir
+menu_help_02.png | 127,44,90,10 | 128,52 | ayuda_menu | Fijar trayectoria
+menu_help_02.png | 235,44,86,10 | 236,52 | ayuda_menu | Renombrar lista
+menu_help_02.png | 356,44,83,10 | 357,52 | ayuda_menu | Reiniciar dirección
+menu_help_02.png | 474,44,37,10 | 475,52 | ayuda_menu | Ninguno
+menu_help_02.png | 30,55,61,10 | 31,63 | ayuda_menu | Aleatorio
+menu_help_02.png | 124,55,93,10 | 125,63 | ayuda_menu | Mover centro
+menu_help_02.png | 249,55,72,10 | 250,63 | ayuda_menu | Cambiar
+menu_help_02.png | 373,55,66,10 | 374,63 | ayuda_menu | Mover
+menu_help_02.png | 456,55,55,10 | 457,63 | ayuda_menu | Mostrar
+menu_help_02.png | 34,66,57,10 | 35,74 | ayuda_menu | Probar
+menu_help_02.png | 127,66,90,10 | 128,74 | ayuda_menu | Ajuste fino
+menu_help_02.png | 249,66,72,10 | 250,74 | ayuda_menu | Mover compás
+menu_help_02.png | 338,66,101,10 | 339,74 | ayuda_menu | Girar/Zoom
+menu_help_02.png | 456,66,55,10 | 457,74 | ayuda_menu | Marcar/Quitar
+menu_help_02.png | 34,77,57,10 | 35,85 | ayuda_menu | Pos. base
+menu_help_02.png | 143,77,74,10 | 144,85 | ayuda_menu | Poner marcador
+menu_help_02.png | 233,77,88,10 | 234,85 | ayuda_menu | Predeterminado
+menu_help_02.png | 357,77,154,10 | 358,85 | ayuda_menu | Reiniciar personaje/cámara
+menu_help_02.png | 34,88,57,10 | 35,96 | ayuda_menu | Quitar todo
+menu_help_02.png | 143,88,74,10 | 144,96 | ayuda_menu | Poner objetivo
+menu_help_02.png | 233,88,88,10 | 234,96 | ayuda_menu | Iniciar medición
+menu_help_02.png | 337,88,102,10 | 338,96 | ayuda_menu | Ir a personaje
+menu_help_02.png | 456,88,55,10 | 457,96 | ayuda_menu | Módulo
+menu_help_02.png | 34,99,57,10 | 35,107 | ayuda_menu | Repetir
+menu_help_02.png | 165,99,52,10 | 166,107 | ayuda_menu | Nota larga
+menu_help_02.png | 248,99,73,10 | 249,107 | ayuda_menu | Memo
+menu_help_02.png | 338,99,101,10 | 339,107 | ayuda_menu | Intercambiar
+menu_help_02.png | 455,99,56,10 | 456,107 | ayuda_menu | Ver
+
+# Miniatura del tutorial (rtmg_thum_02): «clase de ritmo con Hachune» escrito con gis en el pizarrón.
+rtmg_thum_02.png | 4,136,108,13 | 8,147 | gis | Clase de ritmo
+rtmg_thum_02.png | 4,149,108,15 | 17,160 | gis | con Hachune
+
+# Ventanas de resultados (result_win_nm / result_win_edit): etiquetas de interfaz en inglés (TOTAL NOTES, CLEAR RATING, STAGE SCORE…).
+# Se quedan en inglés COMBO, COOL/FINE/SAFE/SAD/WORST.
+result_win_nm.png | 38,98,150,12 | 39,108 | res_blanco | NOTAS TOTALES
+result_win_nm.png | 38,116,86,12 | 39,126 | res_blanco | TASA DE ÉXITO
+result_win_nm.png | 218,97,212,13 | 219,108 | res_blanco | PUNTUACIÓN DE ETAPA
+result_win_nm.png | 218,133,212,13 | 219,144 | res_blanco | PUNTUACIÓN CHANCE TIME
+result_win_nm.png | 218,152,212,13 | 222,163 | res_rosa | PUNTUACIÓN TOTAL
+result_win_nm.png | 218,173,212,13 | 220,184 | res_blanco | PUNTOS
+result_win_nm.png | 218,195,212,12 | 223,205 | res_naranja | PUNTOS TOTALES
+result_win_nm.png | 297,227,42,5 | 299,231 | mini_blanco | OBJ. AYUDA
+result_win_nm.png | 349,227,42,5 | 354,231 | mini_blanco | REPETIR
+result_win_nm.png | 400,227,42,5 | 405,231 | mini_blanco | VOLVER
+result_win_edit.png | 151,71,180,14 | 154,83 | res_titulo | EDICIÓN PERSONALIZADA
+result_win_edit.png | 38,98,150,12 | 39,108 | res_blanco | NOTAS TOTALES
+result_win_edit.png | 38,116,86,12 | 39,126 | res_blanco | TASA DE ÉXITO
+result_win_edit.png | 218,97,212,13 | 219,108 | res_blanco | PUNTUACIÓN DE ETAPA
+result_win_edit.png | 218,133,212,13 | 219,144 | res_blanco | PUNTUACIÓN CHANCE TIME
+result_win_edit.png | 218,152,212,13 | 222,163 | res_rosa | PUNTUACIÓN TOTAL
+result_win_edit.png | 349,227,42,5 | 354,231 | mini_blanco | REPETIR
+result_win_edit.png | 400,227,42,5 | 405,231 | mini_blanco | VOLVER

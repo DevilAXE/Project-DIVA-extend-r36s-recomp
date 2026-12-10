@@ -1,0 +1,199 @@
+# Imágenes con texto, Inglés de EE. UU.. Ver src/lang/image.h.
+# archivo | borrar x,y,ancho,alto | x,línea base | estilo | texto
+# Las líneas de un mismo archivo van juntas.
+
+# Cabeceras de pantalla: el texto japonés va de x=57 a ~200, de y=26 a 39; «POINT», de x=413 a 433, de y=7 a 11.
+menu_title_adhk.png | 54,24,400,20 | 57,39 | cabecera | Ad Hoc
+menu_title_crsl.png | 54,24,400,20 | 57,39 | cabecera | Character Select
+menu_title_edit.png | 54,24,400,20 | 57,39 | cabecera | Edit Mode
+menu_title_home.png | 54,24,400,20 | 57,39 | cabecera | Home
+menu_title_modl.png | 54,24,400,20 | 57,39 | cabecera | Module Convert
+menu_title_msbx.png | 54,24,400,20 | 57,39 | cabecera | Music Box
+menu_title_optn.png | 54,24,400,20 | 57,39 | cabecera | Options
+menu_title_plys.png | 54,24,400,20 | 57,39 | cabecera | Play Record
+menu_title_prvd.png | 54,24,400,20 | 57,39 | cabecera | PV Gallery
+menu_title_room.png | 54,24,400,20 | 57,39 | cabecera | DIVA Room
+menu_title_rtmg.png | 54,24,400,20 | 57,39 | cabecera | Rhythm Game
+menu_title_shop.png | 54,24,400,20 | 57,39 | cabecera | Shop
+menu_title_visl.png | 54,24,400,20 | 57,39 | cabecera | Visual Library
+
+# Ayudas de botones (menu_base_01): aceptar, volver, sí, no y repetir, a la derecha del «:».
+menu_base_01.png | 214,0,42,14 | 216,12 | boton | OK
+menu_base_01.png | 214,13,42,15 | 216,26 | boton | Back
+menu_base_01.png | 214,27,42,15 | 216,39 | boton | Yes
+menu_base_01.png | 207,41,49,15 | 209,53 | boton | No
+menu_base_01.png | 207,55,49,15 | 209,67 | boton | Retry
+
+# home_base_02: objetos 【HELP】/【CHALLENGE】 (texto tras el corchete), cambiar personaje, SET, ITEM, DEFAULT CHARACTER, NO IMAGE.
+home_base_02.png | 162,0,66,13 | 163,9 | ayuda | Play Assist
+home_base_02.png | 162,12,66,13 | 163,21 | ayuda | Combo Guard
+home_base_02.png | 162,24,66,13 | 163,33 | ayuda | Recovery
+home_base_02.png | 160,140,75,12 | 162,149 | ayuda | Survival
+home_base_02.png | 108,115,62,12 | 110,124 | carta_oro | Change Character
+home_base_02.png | 176,115,52,12 | 178,124 | carta_plata | Change Character
+
+# Títulos de las pantallas de sistema (mtit_base_01..05): traspaso de datos, autoguardado, instalar datos, importar contenido adicional y configurar la instalación.
+mtit_base_01.png | 24,1,309,15 | 26,13 | titulo | Data Transfer
+mtit_base_02.png | 24,1,309,15 | 26,13 | titulo | Autosave
+mtit_base_03.png | 24,1,309,15 | 26,13 | titulo | Game Data Install
+mtit_base_04.png | 24,1,309,15 | 26,13 | titulo | Additional Data Import
+mtit_base_05.png | 24,1,309,15 | 26,13 | titulo | Install Settings
+
+# Resultados (menu_result): la cabecera y las dos barras de botones (mover, captura de pantalla, elegir, volver).
+menu_result.png | 22,2,80,14 | 24,13 | titulo_res | Results
+menu_result.png | 256,34,30,11 | 257,42 | barra | Move
+menu_result.png | 304,34,82,11 | 305,42 | barra | Screenshot
+menu_result.png | 404,34,29,11 | 405,42 | barra | Select
+menu_result.png | 450,34,29,11 | 451,42 | barra | Back
+menu_result.png | 357,340,29,11 | 358,348 | barra | Move
+menu_result.png | 404,340,29,11 | 405,348 | barra | Select
+menu_result.png | 450,340,29,11 | 451,348 | barra | Back
+
+# Perfil (plst_base_01): apodo, título, canción favorita, perfil de usuario / amigo y los nombres de personaje en kana.
+plst_base_01.png | 72,4,76,11 | 74,12 | etiqueta | Nickname
+plst_base_01.png | 72,38,76,11 | 74,46 | etiqueta | Title
+plst_base_01.png | 72,72,76,11 | 74,80 | etiqueta | Favorite Song
+plst_base_01.png | 80,121,121,13 | 102,131 | verde | User Profile
+plst_base_01.png | 80,137,121,13 | 120,147 | verde | Friend
+plst_base_01.png | 382,2,78,16 | 386,14 | nombre | Hatsune Miku
+plst_base_01.png | 382,22,78,16 | 386,34 | nombre | Kagamine Rin
+plst_base_01.png | 382,42,78,16 | 386,54 | nombre | Kagamine Len
+plst_base_01.png | 382,62,110,16 | 386,74 | nombre | Megurine Luka
+plst_base_01.png | 382,82,110,16 | 386,94 | nombre | KAITO
+plst_base_01.png | 382,102,110,16 | 386,114 | nombre | MEIKO
+plst_base_01.png | 382,122,110,16 | 386,134 | nombre | Akita Neru
+plst_base_01.png | 382,142,110,16 | 386,154 | nombre | Yowane Haku
+plst_base_01.png | 382,162,110,16 | 386,174 | nombre | Sakine Meiko
+
+# Rango para superar (pv_rank_01), sobre fondo oscuro casi liso.
+pv_rank_01.png | 140,136,232,29 | 200,159 | grande | Clear Rank
+
+# Modo edición (edit_base_04): compás 1/600 e inicio, la lista ritmo…letra (alineada a la derecha en x=73), módulos A/B,
+# cambiar personaje, las pestañas ritmo/objetivo/personaje/escenario y los avisos de inicio/final en ajuste.
+edit_base_04.png | 9,81,38,9 | 10,88 | gris_tab | Bar 1
+edit_base_04.png | 319,81,47,9 | 320,88 | gris_tab | Bar 600
+edit_base_04.png | 1,95,48,9 | 10,102 | gris_tab | Start
+edit_base_04.png | 2,107,74,11 | 32,116 | lista | Rhythm
+edit_base_04.png | 2,121,74,11 | 38,130 | lista | Target
+edit_base_04.png | 2,136,74,10 | 7,144 | lista | Chance Time
+edit_base_04.png | 2,150,74,10 | 35,158 | lista | Camera
+edit_base_04.png | 2,163,74,11 | 11,172 | lista | Background
+edit_base_04.png | 2,178,74,10 | 38,186 | lista | Effect
+edit_base_04.png | 2,192,74,10 | 41,200 | lista | Lyrics
+edit_base_04.png | 14,207,62,8 | 20,213 | modulo_oro | Module A
+edit_base_04.png | 14,220,62,9 | 20,227 | modulo_plata | Module B
+edit_base_04.png | 90,150,53,10 | 102,157 | carta_oro_c | Change
+edit_base_04.png | 90,160,53,8 | 95,165 | carta_oro_c | Character
+edit_base_04.png | 90,208,53,11 | 102,214 | carta_plata_c | Change
+edit_base_04.png | 93,219,50,1 | 95,222 | carta_plata_c | Character
+edit_base_04.png | 165,110,65,10 | 170,118 | pestana | Rhythm
+edit_base_04.png | 165,135,65,10 | 170,143 | pestana | Target
+edit_base_04.png | 165,161,65,10 | 170,168 | pestana | Character
+edit_base_04.png | 165,185,65,10 | 170,193 | pestana | Stage
+edit_base_04.png | 150,201,108,16 | 155,213 | aviso | Setting Start
+edit_base_04.png | 150,219,108,16 | 155,231 | aviso | Setting End
+
+# Ayudas de controles (menu_help_01/02): el texto tras cada «icono:», hasta el siguiente icono. Generado con build/lang_src/img/t/help.py.
+menu_help_01.png | 16,0,77,10 | 17,8 | ayuda_menu | Select
+menu_help_01.png | 109,0,56,10 | 110,8 | ayuda_menu | Back
+menu_help_01.png | 182,0,79,10 | 183,8 | ayuda_menu | Delete
+menu_help_01.png | 278,0,67,10 | 279,8 | ayuda_menu | Flip Horizontal
+menu_help_01.png | 362,0,87,10 | 363,8 | ayuda_menu | Move
+menu_help_01.png | 465,0,46,10 | 466,8 | ayuda_menu | Speed
+menu_help_01.png | 16,11,77,10 | 17,19 | ayuda_menu | Confirm
+menu_help_01.png | 110,11,55,10 | 111,19 | ayuda_menu | Close
+menu_help_01.png | 181,11,80,10 | 182,19 | ayuda_menu | Rhythm
+menu_help_01.png | 278,11,67,10 | 279,19 | ayuda_menu | Change Motion
+menu_help_01.png | 362,11,87,10 | 363,19 | ayuda_menu | Place Multi-Notes
+menu_help_01.png | 461,11,50,10 | 462,19 | ayuda_menu | Move Item
+menu_help_01.png | 15,22,64,10 | 16,30 | ayuda_menu | Load
+menu_help_01.png | 96,22,53,10 | 97,30 | ayuda_menu | Cancel
+menu_help_01.png | 165,22,96,10 | 166,30 | ayuda_menu | Character Select
+menu_help_01.png | 277,22,68,10 | 278,30 | ayuda_menu | Preview
+menu_help_01.png | 361,22,88,10 | 362,30 | ayuda_menu | Change Time
+menu_help_01.png | 462,22,49,10 | 463,30 | ayuda_menu | Zoom
+menu_help_01.png | 16,33,77,10 | 17,41 | ayuda_menu | Save
+menu_help_01.png | 110,33,55,10 | 111,41 | ayuda_menu | Delete Data
+menu_help_01.png | 181,33,80,10 | 182,41 | ayuda_menu | Edit
+menu_help_01.png | 278,33,67,10 | 279,41 | ayuda_menu | Listen
+menu_help_01.png | 362,33,87,10 | 363,41 | ayuda_menu | Change
+menu_help_01.png | 461,33,50,10 | 462,41 | ayuda_menu | Cam. Speed
+menu_help_01.png | 15,44,78,10 | 16,52 | ayuda_menu | Next
+menu_help_01.png | 109,44,56,10 | 110,52 | ayuda_menu | Metronome
+menu_help_01.png | 181,44,80,10 | 182,52 | ayuda_menu | Remove
+menu_help_01.png | 278,44,67,10 | 279,52 | ayuda_menu | Change Layout
+menu_help_01.png | 361,44,88,10 | 362,52 | ayuda_menu | Change Preset
+menu_help_01.png | 461,44,50,10 | 462,52 | ayuda_menu | Time
+menu_help_01.png | 15,55,78,10 | 16,63 | ayuda_menu | Change Color
+menu_help_01.png | 110,55,55,10 | 111,63 | ayuda_menu | Show Info
+menu_help_01.png | 182,55,79,10 | 183,63 | ayuda_menu | Menu
+menu_help_01.png | 277,55,68,10 | 278,63 | ayuda_menu | Recommended
+menu_help_01.png | 361,55,150,10 | 362,63 | ayuda_menu | Move by Beats
+menu_help_01.png | 15,66,78,10 | 16,74 | ayuda_menu | Paste
+menu_help_01.png | 109,66,56,10 | 110,74 | ayuda_menu | Paste
+menu_help_01.png | 182,66,79,10 | 183,74 | ayuda_menu | Information
+menu_help_01.png | 278,66,67,10 | 279,74 | ayuda_menu | Protect
+menu_help_01.png | 361,66,150,10 | 362,74 | ayuda_menu | Change Speed
+menu_help_01.png | 15,77,78,10 | 16,85 | ayuda_menu | Profile
+menu_help_01.png | 109,77,56,10 | 110,85 | ayuda_menu | Flip Vertical
+menu_help_01.png | 182,77,79,10 | 183,85 | ayuda_menu | Play Song
+menu_help_01.png | 277,77,68,10 | 278,85 | ayuda_menu | Rearrange
+menu_help_01.png | 361,77,150,10 | 362,85 | ayuda_menu | Change Playback Start
+menu_help_01.png | 16,88,77,10 | 17,96 | ayuda_menu | Play Summary
+menu_help_01.png | 110,88,55,10 | 111,96 | ayuda_menu | Change BGM
+menu_help_01.png | 181,88,80,10 | 182,96 | ayuda_menu | Copy
+menu_help_01.png | 277,88,68,10 | 278,96 | ayuda_menu | Sort
+menu_help_01.png | 361,88,150,10 | 362,96 | ayuda_menu | Camera Position
+menu_help_02.png | 31,0,60,10 | 32,8 | ayuda_menu | OK
+menu_help_02.png | 107,0,110,10 | 108,8 | ayuda_menu | Move Camera
+menu_help_02.png | 235,0,86,10 | 236,8 | ayuda_menu | Next
+menu_help_02.png | 339,0,83,10 | 340,8 | ayuda_menu | Help Item
+menu_help_02.png | 439,0,72,10 | 440,8 | ayuda_menu | PV Viewer
+menu_help_02.png | 30,11,61,10 | 31,19 | ayuda_menu | System
+menu_help_02.png | 124,11,93,10 | 125,19 | ayuda_menu | Move
+menu_help_02.png | 235,11,86,10 | 236,19 | ayuda_menu | Switch Mode
+menu_help_02.png | 337,11,67,10 | 338,19 | ayuda_menu | Default
+menu_help_02.png | 422,11,89,10 | 423,19 | ayuda_menu | Character Select
+menu_help_02.png | 30,22,61,10 | 31,30 | ayuda_menu | To Beat
+menu_help_02.png | 127,22,90,10 | 128,30 | ayuda_menu | Move
+menu_help_02.png | 236,22,85,10 | 237,30 | ayuda_menu | Register
+menu_help_02.png | 354,22,50,10 | 355,30 | ayuda_menu | Zoom
+menu_help_02.png | 436,22,75,10 | 437,30 | ayuda_menu | Default
+menu_help_02.png | 31,33,60,10 | 32,41 | ayuda_menu | Character
+menu_help_02.png | 126,33,91,10 | 127,41 | ayuda_menu | Set Direction
+menu_help_02.png | 235,33,86,10 | 236,41 | ayuda_menu | Previous
+menu_help_02.png | 338,33,66,10 | 339,41 | ayuda_menu | Rotate
+menu_help_02.png | 435,33,76,10 | 436,41 | ayuda_menu | Select All
+menu_help_02.png | 31,44,60,10 | 32,52 | ayuda_menu | Exit
+menu_help_02.png | 127,44,90,10 | 128,52 | ayuda_menu | Set Path
+menu_help_02.png | 235,44,86,10 | 236,52 | ayuda_menu | Rename Playlist
+menu_help_02.png | 356,44,83,10 | 357,52 | ayuda_menu | Reset Direction
+menu_help_02.png | 474,44,37,10 | 475,52 | ayuda_menu | None
+menu_help_02.png | 30,55,61,10 | 31,63 | ayuda_menu | Shuffle
+menu_help_02.png | 124,55,93,10 | 125,63 | ayuda_menu | Move Center
+menu_help_02.png | 249,55,72,10 | 250,63 | ayuda_menu | Switch
+menu_help_02.png | 373,55,66,10 | 374,63 | ayuda_menu | Move
+menu_help_02.png | 456,55,55,10 | 457,63 | ayuda_menu | Show
+menu_help_02.png | 34,66,57,10 | 35,74 | ayuda_menu | Test Play
+menu_help_02.png | 127,66,90,10 | 128,74 | ayuda_menu | Fine Move
+menu_help_02.png | 249,66,72,10 | 250,74 | ayuda_menu | Move Bar
+menu_help_02.png | 338,66,101,10 | 339,74 | ayuda_menu | Rotate/Zoom
+menu_help_02.png | 456,66,55,10 | 457,74 | ayuda_menu | Select/Clear
+menu_help_02.png | 34,77,57,10 | 35,85 | ayuda_menu | Base Pos.
+menu_help_02.png | 143,77,74,10 | 144,85 | ayuda_menu | Place Marker
+menu_help_02.png | 233,77,88,10 | 234,85 | ayuda_menu | Default
+menu_help_02.png | 357,77,154,10 | 358,85 | ayuda_menu | Reset Character/Camera
+menu_help_02.png | 34,88,57,10 | 35,96 | ayuda_menu | Remove All
+menu_help_02.png | 143,88,74,10 | 144,96 | ayuda_menu | Place Target
+menu_help_02.png | 233,88,88,10 | 234,96 | ayuda_menu | Start Measuring
+menu_help_02.png | 337,88,102,10 | 338,96 | ayuda_menu | Character Jump
+menu_help_02.png | 456,88,55,10 | 457,96 | ayuda_menu | Module
+menu_help_02.png | 34,99,57,10 | 35,107 | ayuda_menu | Repeat
+menu_help_02.png | 165,99,52,10 | 166,107 | ayuda_menu | Hold Note
+menu_help_02.png | 248,99,73,10 | 249,107 | ayuda_menu | Memo
+menu_help_02.png | 338,99,101,10 | 339,107 | ayuda_menu | Swap
+menu_help_02.png | 455,99,56,10 | 456,107 | ayuda_menu | View
+
+# Miniatura del tutorial (rtmg_thum_02): «clase de ritmo con Hachune» escrito con gis en el pizarrón.
+rtmg_thum_02.png | 4,136,108,13 | 25,147 | gis | Hachune's
+rtmg_thum_02.png | 4,149,108,15 | 6,160 | gis | Rhythm Game Class

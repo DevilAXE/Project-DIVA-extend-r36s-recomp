@@ -1,0 +1,10 @@
+# Direcciones del juego donde el código generado llama a psp_game_hook (src/host/main.c).
+# Una por línea; lo que sigue a # es comentario. Las leen scripts/regen.ps1 y el launcher
+# (al preparar el juego desde el paquete), así que basta con cambiarlas aquí.
+089BC2DC  # juicio de notas: avisa al mezclador de que suena una canción (SONG_FRAME_HOOK)
+08A9C870  # lector del mando de Alchemy (DIVAEX_PADLOG)
+08ADC920  # bucle de presentación: 60 FPS (FPS60_HOOK)
+08912740  # instrucción de la traducción española en 0x0891273C (SONG37_HOOK)
+08B93CFC  # informe de errores de CRI (mensaje, argumento)
+08B93C7C  # segundo informe de errores de CRI (mensaje)
+# Para investigar una función, añádela aquí y ejecuta con DIVAEX_HOOKS=1 (ver trace_hook en main.c).

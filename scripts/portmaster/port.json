@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "name": "divaextend.zip",
+  "items": [
+    "DivaExtend.sh",
+    "divaextend"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Hatsune Miku: Project DIVA extend",
+    "porter": [
+      "madlampadaire"
+    ],
+    "desc": "Static recompilation of the PSP rhythm game Hatsune Miku: Project DIVA extend (NPJH50465 v1.01). It runs the original game code natively, with an OpenGL ES 3 renderer for the Mali-G31 and a software fallback.",
+    "desc_md": null,
+    "inst": "You need your own copy of the game. On a Linux PC, run scripts/prepare-linux.sh with your ISO and scripts/build-r36s.sh, then copy the resulting game/ folder (game/jp and game/data) into divaextend/ next to the executable. The port does not include any game data.",
+    "inst_md": null,
+    "genres": [
+      "rhythm"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [],
+    "store": [],
+    "availability": "full",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": "2.27"
+  }
+}

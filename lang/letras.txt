@@ -1,0 +1,20 @@
+# Letras que la fuente del juego no tiene. Cada una se escribe con el byte de un kana de medio ancho
+# (A6–DF, la fila de kana de la fuente), que el juego no muestra, y se dibuja en la casilla de ese
+# kana (src/lang/font.c). Común a todos los idiomas. Añade letras solo al final: un byte que cambia
+# de letra cambia la fuente. src/lang/font.c tiene que saber componer cada letra de esta lista.
+A6 á
+A7 é
+A8 í
+A9 ó
+AA ú
+AB Á
+AC É
+AD Í
+AE Ó
+AF Ú
+B0 ñ
+B1 Ñ
+B2 ü
+B3 Ü
+B4 ¿
+B5 ¡
